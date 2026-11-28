@@ -1,0 +1,18 @@
+services:
+  app:
+    build: .
+    ports: ["3000:3000"]
+    environment:
+      SARVAM_API_KEY: ${SARVAM_API_KEY:-}
+      DATA_DIR: /data
+    volumes:
+      - data:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:3000/api/health', timeout=3).close()"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  data:

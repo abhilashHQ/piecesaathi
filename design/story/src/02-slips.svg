@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <title>Paper slips and cash from the week, flying loose</title>
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="11" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.96  0 0 0 0 0.93  0 0 0 0 0.87  0 0 0 0.06 0"/>
+    </filter>
+    <radialGradient id="glow" cx="50%" cy="48%" r="60%">
+      <stop offset="0" stop-color="#3A4C9E"/>
+      <stop offset="1" stop-color="#25336F"/>
+    </radialGradient>
+    <g id="note">
+      <rect width="120" height="58" rx="4" fill="#A9BFA0"/>
+      <rect x="5" y="5" width="110" height="48" rx="2" fill="none" stroke="#6F8B67" stroke-width="1.5"/>
+      <circle cx="88" cy="29" r="16" fill="none" stroke="#6F8B67" stroke-width="1.5"/>
+      <circle cx="88" cy="29" r="9" fill="#C4D4BC"/>
+      <path d="M14 14 h40 M14 44 h28" stroke="#6F8B67" stroke-width="2"/>
+      <text x="16" y="36" font-family="Mukta, 'Nirmala UI', sans-serif" font-size="17" font-weight="700" fill="#3F5A3A">₹100</text>
+    </g>
+    <g id="scrap">
+      <path d="M0 0 H120 V70 L112 74 L104 69 L95 75 L86 70 L77 74 L68 69 L58 75 L48 70 L38 74 L28 69 L18 75 L8 70 L0 73 Z" fill="#F1E6D0"/>
+      <path d="M12 18 h72 M12 34 h90 M12 50 h56" stroke="#B7A98E" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <g id="layer-bg">
+  <rect width="800" height="500" fill="url(#glow)"/>
+  <g fill="#B98B2E" opacity="0.55">
+    <circle cx="70" cy="60" r="2.5"/><circle cx="160" cy="430" r="2.5"/><circle cx="730" cy="90" r="2.5"/>
+    <circle cx="690" cy="440" r="2.5"/><circle cx="420" cy="40" r="2"/><circle cx="260" cy="470" r="2"/>
+    <circle cx="560" cy="470" r="2"/><circle cx="40" cy="260" r="2"/><circle cx="770" cy="270" r="2"/>
+  </g>
+
+  <g fill="none" stroke="#F6EEDF" stroke-width="3" stroke-linecap="round" opacity="0.35">
+    <path d="M120 300 C150 290 170 300 196 292"/>
+    <path d="M110 324 C140 318 160 326 182 320"/>
+    <path d="M590 92 C620 80 640 88 664 78"/>
+    <path d="M226 120 C246 100 266 100 284 88"/>
+    <path d="M618 380 C640 366 660 370 684 358"/>
+  </g>
+
+  <use href="#scrap" transform="translate(84 70) rotate(-14) scale(0.9)" opacity="0.92"/>
+  <use href="#scrap" transform="translate(600 300) rotate(16)" opacity="0.92"/>
+  <use href="#scrap" transform="translate(250 360) rotate(8) scale(0.8)" opacity="0.92"/>
+  </g>
+
+  <g id="layer-note1" transform="translate(176 194) rotate(-18)">
+    <use href="#note" transform="translate(-60 -29)"/>
+  </g>
+  <g id="layer-note2" transform="translate(118 256) rotate(-6)">
+    <use href="#note" transform="translate(-60 -29)"/>
+  </g>
+  <g id="layer-note3" transform="translate(206 300) rotate(12)">
+    <use href="#note" transform="translate(-60 -29)"/>
+  </g>
+
+  <g id="layer-thu" transform="translate(560 150) rotate(10)">
+    <path d="M-86 -54 H86 V48 L78 54 L70 48 L60 55 L50 49 L40 55 L30 48 L20 54 L10 48 L0 55 L-10 48 L-20 54 L-30 48 L-40 55 L-50 49 L-60 55 L-70 48 L-78 54 L-86 48 Z" fill="#F6EEDF"/>
+    <text x="-70" y="-24" font-family="Mukta, 'Nirmala UI', sans-serif" font-size="16" font-weight="600" fill="#857C6C">गुरुवार · धागा</text>
+    <text x="-70" y="26" font-family="Mukta, 'Nirmala UI', sans-serif" font-size="40" font-weight="700" fill="#B8432C">− ₹30</text>
+  </g>
+
+  <g id="layer-mon" transform="translate(410 262) rotate(-5)">
+    <path d="M-10 6 H240 V160 L-10 160 Z" fill="#1C2340" opacity="0.25" transform="translate(-112 -78)"/>
+    <path d="M-122 -86 H122 V70 L112 78 L101 71 L90 79 L79 71 L68 78 L57 71 L46 79 L35 71 L24 78 L13 71 L2 79 L-9 71 L-20 78 L-31 71 L-42 79 L-53 71 L-64 78 L-75 71 L-86 79 L-97 71 L-108 78 L-122 72 Z" fill="#FBF5EA"/>
+    <path d="M-122 -86 H122 V-66 H-122 Z" fill="#E8921E"/>
+    <circle cx="-102" cy="-76" r="4" fill="#FBF5EA"/>
+    <text x="-104" y="-36" font-family="Mukta, 'Nirmala UI', sans-serif" font-size="18" font-weight="600" fill="#857C6C">सोमवार · पीस</text>
+    <text x="-104" y="22" font-family="Mukta, 'Nirmala UI', sans-serif" font-size="58" font-weight="700" fill="#1C2340">40 × 12</text>
+    <path d="M-104 36 C-40 32 20 38 96 33" fill="none" stroke="#B98B2E" stroke-width="3" stroke-linecap="round"/>
+    <text x="-104" y="60" font-family="Mukta, 'Nirmala UI', sans-serif" font-size="20" font-weight="600" fill="#2E3F8F">= ₹480</text>
+  </g>
+
+  <g id="layer-coins">
+    <circle cx="300" cy="96" r="17" fill="#B98B2E"/>
+    <circle cx="300" cy="96" r="11" fill="none" stroke="#D9B45A" stroke-width="2"/>
+    <circle cx="660" cy="250" r="14" fill="#B98B2E"/>
+    <circle cx="660" cy="250" r="9" fill="none" stroke="#D9B45A" stroke-width="2"/>
+  </g>
+
+  <g id="layer-spool" transform="translate(640 400) rotate(-20)">
+    <ellipse cx="0" cy="0" rx="22" ry="9" fill="#E8921E"/>
+    <rect x="-22" y="-26" width="44" height="26" fill="#E8921E"/>
+    <ellipse cx="0" cy="-26" rx="22" ry="9" fill="#F2B04F"/>
+    <ellipse cx="0" cy="-26" rx="6" ry="2.5" fill="#8A5A33"/>
+    <path d="M-22 -16 C-60 -10 -80 30 -120 26" fill="none" stroke="#E8921E" stroke-width="2"/>
+  </g>
+
+  <rect id="layer-grain" width="800" height="500" filter="url(#grain)"/>
+</svg>

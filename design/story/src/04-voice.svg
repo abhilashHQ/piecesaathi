@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <title>Shabana (fictional example) speaks an entry into her phone khata</title>
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.11  0 0 0 0 0.14  0 0 0 0 0.25  0 0 0 0.07 0"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="#F1DFBD"/>
+  <circle cx="300" cy="270" r="230" fill="#F6EEDF"/>
+  <circle cx="300" cy="270" r="230" fill="none" stroke="#B98B2E" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <g fill="#B98B2E" opacity="0.5">
+    <circle cx="700" cy="60" r="3"/><circle cx="740" cy="110" r="2"/><circle cx="672" cy="452" r="3"/>
+    <circle cx="60" cy="440" r="2"/><circle cx="40" cy="70" r="3"/><circle cx="760" cy="380" r="2"/>
+  </g>
+
+  <g>
+    <path d="M120 520 C126 420 190 372 252 360 L348 360 C410 372 474 420 480 520 Z" fill="#E8921E"/>
+    <path d="M276 360 L300 398 L324 360 Z" fill="#C97716"/>
+    <path d="M286 378 L300 398 L314 378" fill="none" stroke="#B98B2E" stroke-width="2.5"/>
+    <rect x="282" y="322" width="36" height="44" rx="12" fill="#92593A"/>
+
+    <g transform="translate(300 255) rotate(4) scale(1.6) translate(-400 -190)">
+      <path d="M356 212 C352 164 372 140 400 140 C428 140 448 164 444 212 C442 234 438 244 430 248 Q400 258 370 248 C362 244 358 234 356 212 Z" fill="#2E3F8F"/>
+      <ellipse cx="400" cy="190" rx="30" ry="36" fill="#A86B45"/>
+      <path d="M370 182 C372 160 386 152 400 152 C414 152 428 160 430 182 C424 170 414 164 400 166 C386 164 376 170 370 182 Z" fill="#231A17"/>
+      <ellipse cx="390.5" cy="191" rx="2.8" ry="3.4" fill="#1C2340"/>
+      <ellipse cx="413.5" cy="191" rx="2.8" ry="3.4" fill="#1C2340"/>
+      <path d="M383 187 q6 -3 12 0 M406 187 q6 -3 12 0" fill="none" stroke="#1C2340" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M382 181 q6 -3 12 -1 M406 180 q6 -2 12 1" fill="none" stroke="#231A17" stroke-width="2" stroke-linecap="round"/>
+      <path d="M401 194 q-2 8 2 10" fill="none" stroke="#92593A" stroke-width="2" stroke-linecap="round"/>
+      <path d="M394 212 q7 -2 14 0 q-1 8 -7 8 q-6 0 -7 -8 Z" fill="#5E2A1E"/>
+      <ellipse cx="382" cy="204" rx="5" ry="3" fill="#C27D57" opacity="0.6"/>
+      <ellipse cx="419" cy="204" rx="5" ry="3" fill="#C27D57" opacity="0.6"/>
+      <path d="M356 212 C352 164 372 140 400 140 C428 140 448 164 444 212" fill="none" stroke="#B98B2E" stroke-width="2.4"/>
+    </g>
+
+    <path d="M240 330 C214 340 186 360 176 400 L170 520 L214 520 C214 450 226 380 252 340 Z" fill="#2E3F8F"/>
+    <path d="M252 340 C226 380 214 450 214 520" fill="none" stroke="#B98B2E" stroke-width="3.5"/>
+    <path d="M360 330 C388 340 412 360 422 400 L428 520 L386 520 C386 450 376 380 350 340 Z" fill="#2E3F8F"/>
+    <path d="M350 340 C376 380 386 450 386 520" fill="none" stroke="#B98B2E" stroke-width="3.5"/>
+  </g>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M396 274 A 26 26 0 0 1 396 312" stroke="#E8921E" stroke-width="5"/>
+    <path d="M416 258 A 46 46 0 0 1 416 328" stroke="#E8921E" stroke-width="5" opacity="0.75"/>
+    <path d="M436 242 A 66 66 0 0 1 436 344" stroke="#B98B2E" stroke-width="5" opacity="0.55"/>
+  </g>
+
+  <g stroke-linecap="round" fill="none">
+    <path d="M452 530 C456 500 470 478 486 466" stroke="#E8921E" stroke-width="48"/>
+    <path d="M478 470 C500 446 516 430 532 418" stroke="#A86B45" stroke-width="34"/>
+  </g>
+  <ellipse cx="540" cy="410" rx="40" ry="28" fill="#A86B45"/>
+
+  <g transform="rotate(-5 560 255)">
+    <rect x="484" y="74" width="156" height="340" rx="24" fill="#1C2340"/>
+    <rect x="494" y="88" width="136" height="312" rx="14" fill="#F6EEDF"/>
+    <rect x="544" y="80" width="36" height="5" rx="2.5" fill="#3A4360"/>
+    <rect x="494" y="88" width="136" height="44" rx="14" fill="#2E3F8F"/>
+    <rect x="494" y="116" width="136" height="16" fill="#2E3F8F"/>
+    <text x="562" y="118" text-anchor="middle" font-family="Mukta, sans-serif" font-size="17" font-weight="700" fill="#F6EEDF">मेरा खाता</text>
+
+    <rect x="504" y="144" width="116" height="118" rx="10" fill="#FFFFFF"/>
+    <rect x="504" y="144" width="6" height="118" rx="3" fill="#E8921E"/>
+    <text x="518" y="168" font-family="Mukta, sans-serif" font-size="14" font-weight="600" fill="#857C6C">शनिवार</text>
+    <text x="518" y="202" font-family="Mukta, sans-serif" font-size="26" font-weight="700" fill="#1C2340">25 × 12</text>
+    <text x="518" y="228" font-family="Mukta, sans-serif" font-size="18" font-weight="600" fill="#2E3F8F">= ₹300</text>
+    <circle cx="600" cy="244" r="11" fill="#2F7A57"/>
+    <path d="M594 244 l4 4 l8 -9" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g stroke="#D9CCB4" stroke-width="5" stroke-linecap="round">
+      <path d="M508 286 h64"/><path d="M596 286 h20"/>
+      <path d="M508 306 h50"/><path d="M596 306 h20"/>
+    </g>
+
+    <rect x="504" y="328" width="116" height="56" rx="10" fill="#2E3F8F"/>
+    <text x="516" y="350" font-family="Mukta, sans-serif" font-size="13" font-weight="600" fill="#C9D0EE">बाकी</text>
+    <text x="516" y="375" font-family="Mukta, sans-serif" font-size="22" font-weight="700" fill="#F6EEDF">₹450</text>
+    <path d="M486 420 C478 404 478 386 488 372" fill="none" stroke="#A86B45" stroke-width="17" stroke-linecap="round"/>
+    <g stroke="#A86B45" stroke-width="14" stroke-linecap="round">
+      <path d="M634 340 h12"/><path d="M634 362 h13"/><path d="M634 384 h12"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="18" y="14" width="196" height="44" rx="10" fill="#1C2340" opacity="0.9"/>
+    <text x="32" y="34" font-family="Mukta, sans-serif" font-size="15" font-weight="700" fill="#F6EEDF">शबाना · काल्पनिक उदाहरण</text>
+    <text x="32" y="50" font-family="Mukta, sans-serif" font-size="12" font-weight="400" fill="#E4D3B5">Shabana · a fictional example</text>
+  </g>
+
+  <rect width="800" height="500" filter="url(#grain)"/>
+</svg>

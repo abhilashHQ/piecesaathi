@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <title>The contractor's register says ₹150. Her own page is still blank.</title>
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.11  0 0 0 0 0.14  0 0 0 0 0.25  0 0 0 0.07 0"/>
+    </filter>
+    <pattern id="rule" width="10" height="34" patternUnits="userSpaceOnUse">
+      <rect width="10" height="34" fill="#F8F1E2"/>
+      <rect y="33" width="10" height="1.5" fill="#B9C3E3"/>
+    </pattern>
+  </defs>
+
+  <g id="layer-bg">
+  <rect width="800" height="500" fill="#C99561"/>
+  <g stroke="#B98252" stroke-width="2" fill="none" opacity="0.8">
+    <path d="M0 96 C200 90 420 102 800 92"/>
+    <path d="M0 214 C260 222 520 206 800 216"/>
+    <path d="M0 338 C220 330 500 344 800 334"/>
+    <path d="M0 456 C300 462 560 450 800 458"/>
+  </g>
+  <path d="M120 140 C140 120 170 124 180 140 M610 420 C640 410 660 414 672 430" stroke="#B98252" stroke-width="2" fill="none"/>
+  </g>
+
+  <g id="layer-contractor" transform="translate(228 250) rotate(-4)">
+    <rect x="-168" y="-196" width="340" height="404" rx="10" fill="#1C2340" opacity="0.22" transform="translate(8 10)"/>
+    <rect x="-168" y="-196" width="340" height="404" rx="10" fill="#7A2E22"/>
+    <rect x="-168" y="-196" width="26" height="404" rx="6" fill="#5E2219"/>
+    <rect x="-136" y="-184" width="296" height="380" rx="4" fill="url(#rule)"/>
+    <line x1="-92" y1="-184" x2="-92" y2="196" stroke="#D58B7A" stroke-width="2"/>
+    <line x1="80" y1="-184" x2="80" y2="196" stroke="#D58B7A" stroke-width="1.5"/>
+    <rect x="-136" y="-184" width="296" height="40" fill="#EADCC2"/>
+    <text x="12" y="-157" text-anchor="middle" font-family="Mukta, 'Nirmala UI', sans-serif" font-size="22" font-weight="700" fill="#7A2E22">ठेकेदार का रजिस्टर</text>
+    <g fill="#2B3352">
+      <text font-family="Mukta, sans-serif" font-size="21" x="-128" y="-114">सोम</text>
+      <text font-family="Mukta, sans-serif" font-size="21" x="-82" y="-114">40 × 12</text>
+      <text font-family="Mukta, sans-serif" font-size="21" x="150" y="-114" text-anchor="end">480</text>
+      <text font-family="Mukta, sans-serif" font-size="21" x="-128" y="-80">बुध</text>
+      <text font-family="Mukta, sans-serif" font-size="21" x="-82" y="-80">नकद</text>
+      <text font-family="Mukta, sans-serif" font-size="21" x="150" y="-80" text-anchor="end">− 300</text>
+      <text font-family="Mukta, sans-serif" font-size="21" x="-128" y="-46">गुरु</text>
+      <text font-family="Mukta, sans-serif" font-size="21" x="-82" y="-46">धागा</text>
+      <text font-family="Mukta, sans-serif" font-size="21" x="150" y="-46" text-anchor="end">− 30</text>
+    </g>
+    <path d="M-82 -22 H150" stroke="#2B3352" stroke-width="2"/>
+    <text x="-82" y="22" font-family="Mukta, 'Nirmala UI', sans-serif" font-size="24" font-weight="600" fill="#2B3352">बाकी</text>
+    <text x="150" y="30" text-anchor="end" font-family="Mukta, 'Nirmala UI', sans-serif" font-size="52" font-weight="700" fill="#B8432C">₹150</text>
+    <path d="M18 -12 C70 -24 168 -16 164 14 C160 48 64 52 24 42 C-2 34 -4 2 30 -8" fill="none" stroke="#B8432C" stroke-width="3" stroke-linecap="round"/>
+    <g stroke="#C9BDA5" stroke-width="3" stroke-linecap="round">
+      <path d="M-82 92 h90"/><path d="M-82 126 h60"/><path d="M-82 160 h110"/>
+    </g>
+  </g>
+
+  <g id="layer-mine" transform="translate(578 258) rotate(5)">
+    <rect x="-150" y="-180" width="300" height="370" rx="10" fill="#1C2340" opacity="0.22" transform="translate(8 10)"/>
+    <rect x="-150" y="-180" width="300" height="370" rx="10" fill="#2E3F8F"/>
+    <g fill="#B98B2E">
+      <circle cx="-150" cy="-140" r="6"/><circle cx="-150" cy="-90" r="6"/><circle cx="-150" cy="-40" r="6"/>
+      <circle cx="-150" cy="10" r="6"/><circle cx="-150" cy="60" r="6"/><circle cx="-150" cy="110" r="6"/><circle cx="-150" cy="160" r="6"/>
+    </g>
+    <rect x="-130" y="-168" width="266" height="346" rx="4" fill="url(#rule)"/>
+    <rect x="-130" y="-168" width="266" height="40" fill="#F6EEDF"/>
+    <text x="3" y="-141" text-anchor="middle" font-family="Mukta, 'Nirmala UI', sans-serif" font-size="22" font-weight="700" fill="#2E3F8F">मेरा हिसाब</text>
+    <path d="M-30 -50 C-30 -98 50 -104 52 -54 C54 -22 8 -14 6 18 L6 34" fill="none" stroke="#E8921E" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="6" cy="84" r="14" fill="#E8921E"/>
+  </g>
+
+  <g id="layer-pen" transform="translate(408 438) rotate(-28)">
+    <rect x="-70" y="-6" width="140" height="12" rx="6" fill="#1C2340"/>
+    <rect x="30" y="-6" width="12" height="12" fill="#B98B2E"/>
+    <path d="M70 -6 L90 0 L70 6 Z" fill="#EADCC2"/>
+  </g>
+
+
+  <rect id="layer-grain" width="800" height="500" filter="url(#grain)"/>
+</svg>

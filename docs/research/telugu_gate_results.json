@@ -1,0 +1,1214 @@
+{
+  "number_coverage": {
+    "1": {
+      "canonical": "ఒకటి",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఒకటి"
+      ]
+    },
+    "2": {
+      "canonical": "రెండు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "రెండు"
+      ]
+    },
+    "3": {
+      "canonical": "మూడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "మూడు"
+      ]
+    },
+    "4": {
+      "canonical": "నాలుగు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "నాలుగు"
+      ]
+    },
+    "5": {
+      "canonical": "ఐదు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఐదు"
+      ]
+    },
+    "6": {
+      "canonical": "ఆరు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఆరు"
+      ]
+    },
+    "7": {
+      "canonical": "ఏడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఏడు"
+      ]
+    },
+    "8": {
+      "canonical": "ఎనిమిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఎనిమిది"
+      ]
+    },
+    "9": {
+      "canonical": "తొమ్మిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "తొమ్మిది"
+      ]
+    },
+    "10": {
+      "canonical": "పది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "పది"
+      ]
+    },
+    "11": {
+      "canonical": "పదకొండు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "పదకొండు"
+      ]
+    },
+    "12": {
+      "canonical": "పన్నెండు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "పన్నెండు"
+      ]
+    },
+    "13": {
+      "canonical": "పదమూడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "పదమూడు"
+      ]
+    },
+    "14": {
+      "canonical": "పద్నాలుగు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "పద్నాలుగు"
+      ]
+    },
+    "15": {
+      "canonical": "పదిహేను",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "పదిహేను"
+      ]
+    },
+    "16": {
+      "canonical": "పదహారు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "పదహారు"
+      ]
+    },
+    "17": {
+      "canonical": "పదిహేడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "పదిహేడు"
+      ]
+    },
+    "18": {
+      "canonical": "పద్దెనిమిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "పద్దెనిమిది"
+      ]
+    },
+    "19": {
+      "canonical": "పంతొమ్మిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "పంతొమ్మిది"
+      ]
+    },
+    "20": {
+      "canonical": "ఇరవై",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఇరవై"
+      ]
+    },
+    "21": {
+      "canonical": "ఇరవై ఒకటి",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఇరవై ఒకటి"
+      ]
+    },
+    "22": {
+      "canonical": "ఇరవై రెండు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఇరవై రెండు",
+        "ఇరవైరెండు"
+      ]
+    },
+    "23": {
+      "canonical": "ఇరవై మూడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఇరవై మూడు"
+      ]
+    },
+    "24": {
+      "canonical": "ఇరవై నాలుగు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఇరవై నాలుగు",
+        "ఇరవైనాలుగు"
+      ]
+    },
+    "25": {
+      "canonical": "ఇరవై ఐదు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఇరవై ఐదు",
+        "ఇరవైఐదు"
+      ]
+    },
+    "26": {
+      "canonical": "ఇరవై ఆరు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఇరవై ఆరు"
+      ]
+    },
+    "27": {
+      "canonical": "ఇరవై ఏడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఇరవై ఏడు"
+      ]
+    },
+    "28": {
+      "canonical": "ఇరవై ఎనిమిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఇరవై ఎనిమిది"
+      ]
+    },
+    "29": {
+      "canonical": "ఇరవై తొమ్మిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఇరవై తొమ్మిది"
+      ]
+    },
+    "30": {
+      "canonical": "ముప్పై",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ముప్పై"
+      ]
+    },
+    "31": {
+      "canonical": "ముప్పై ఒకటి",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ముప్పై ఒకటి"
+      ]
+    },
+    "32": {
+      "canonical": "ముప్పై రెండు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ముప్పై రెండు"
+      ]
+    },
+    "33": {
+      "canonical": "ముప్పై మూడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ముప్పై మూడు",
+        "ముప్పైమూడు"
+      ]
+    },
+    "34": {
+      "canonical": "ముప్పై నాలుగు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ముప్పై నాలుగు"
+      ]
+    },
+    "35": {
+      "canonical": "ముప్పై ఐదు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ముప్పై ఐదు"
+      ]
+    },
+    "36": {
+      "canonical": "ముప్పై ఆరు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ముప్పై ఆరు"
+      ]
+    },
+    "37": {
+      "canonical": "ముప్పై ఏడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ముప్పై ఏడు"
+      ]
+    },
+    "38": {
+      "canonical": "ముప్పై ఎనిమిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ముప్పై ఎనిమిది"
+      ]
+    },
+    "39": {
+      "canonical": "ముప్పై తొమ్మిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ముప్పై తొమ్మిది"
+      ]
+    },
+    "40": {
+      "canonical": "నలభై",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "నలభై"
+      ]
+    },
+    "41": {
+      "canonical": "నలభై ఒకటి",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "నలభై ఒకటి"
+      ]
+    },
+    "42": {
+      "canonical": "నలభై రెండు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "నలభై రెండు"
+      ]
+    },
+    "43": {
+      "canonical": "నలభై మూడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "నలభై మూడు"
+      ]
+    },
+    "44": {
+      "canonical": "నలభై నాలుగు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "నలభై నాలుగు"
+      ]
+    },
+    "45": {
+      "canonical": "నలభై ఐదు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "నలభై ఐదు"
+      ]
+    },
+    "46": {
+      "canonical": "నలభై ఆరు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "నలభై ఆరు"
+      ]
+    },
+    "47": {
+      "canonical": "నలభై ఏడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "నలభై ఏడు"
+      ]
+    },
+    "48": {
+      "canonical": "నలభై ఎనిమిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "నలభై ఎనిమిది"
+      ]
+    },
+    "49": {
+      "canonical": "నలభై తొమ్మిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "నలభై తొమ్మిది"
+      ]
+    },
+    "50": {
+      "canonical": "యాభై",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "యాభై"
+      ]
+    },
+    "51": {
+      "canonical": "యాభై ఒకటి",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "యాభై ఒకటి"
+      ]
+    },
+    "52": {
+      "canonical": "యాభై రెండు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "యాభై రెండు"
+      ]
+    },
+    "53": {
+      "canonical": "యాభై మూడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "యాభై మూడు"
+      ]
+    },
+    "54": {
+      "canonical": "యాభై నాలుగు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "యాభై నాలుగు"
+      ]
+    },
+    "55": {
+      "canonical": "యాభై ఐదు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "యాభై ఐదు"
+      ]
+    },
+    "56": {
+      "canonical": "యాభై ఆరు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "యాభై ఆరు"
+      ]
+    },
+    "57": {
+      "canonical": "యాభై ఏడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "యాభై ఏడు"
+      ]
+    },
+    "58": {
+      "canonical": "యాభై ఎనిమిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "యాభై ఎనిమిది"
+      ]
+    },
+    "59": {
+      "canonical": "యాభై తొమ్మిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "యాభై తొమ్మిది"
+      ]
+    },
+    "60": {
+      "canonical": "అరవై",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "అరవై"
+      ]
+    },
+    "61": {
+      "canonical": "అరవై ఒకటి",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "అరవై ఒకటి"
+      ]
+    },
+    "62": {
+      "canonical": "అరవై రెండు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "అరవై రెండు"
+      ]
+    },
+    "63": {
+      "canonical": "అరవై మూడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "అరవై మూడు"
+      ]
+    },
+    "64": {
+      "canonical": "అరవై నాలుగు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "అరవై నాలుగు"
+      ]
+    },
+    "65": {
+      "canonical": "అరవై ఐదు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "అరవై ఐదు"
+      ]
+    },
+    "66": {
+      "canonical": "అరవై ఆరు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "అరవై ఆరు"
+      ]
+    },
+    "67": {
+      "canonical": "అరవై ఏడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "అరవై ఏడు"
+      ]
+    },
+    "68": {
+      "canonical": "అరవై ఎనిమిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "అరవై ఎనిమిది"
+      ]
+    },
+    "69": {
+      "canonical": "అరవై తొమ్మిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "అరవై తొమ్మిది"
+      ]
+    },
+    "70": {
+      "canonical": "డెబ్బై",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "డెబ్బై"
+      ]
+    },
+    "71": {
+      "canonical": "డెబ్బై ఒకటి",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "డెబ్బై ఒకటి"
+      ]
+    },
+    "72": {
+      "canonical": "డెబ్బై రెండు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "డెబ్బై రెండు"
+      ]
+    },
+    "73": {
+      "canonical": "డెబ్బై మూడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "డెబ్బై మూడు"
+      ]
+    },
+    "74": {
+      "canonical": "డెబ్బై నాలుగు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "డెబ్బై నాలుగు"
+      ]
+    },
+    "75": {
+      "canonical": "డెబ్బై ఐదు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "డెబ్బై ఐదు"
+      ]
+    },
+    "76": {
+      "canonical": "డెబ్బై ఆరు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "డెబ్బై ఆరు"
+      ]
+    },
+    "77": {
+      "canonical": "డెబ్బై ఏడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "డెబ్బై ఏడు"
+      ]
+    },
+    "78": {
+      "canonical": "డెబ్బై ఎనిమిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "డెబ్బై ఎనిమిది"
+      ]
+    },
+    "79": {
+      "canonical": "డెబ్బై తొమ్మిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "డెబ్బై తొమ్మిది"
+      ]
+    },
+    "80": {
+      "canonical": "ఎనభై",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఎనభై"
+      ]
+    },
+    "81": {
+      "canonical": "ఎనభై ఒకటి",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఎనభై ఒకటి"
+      ]
+    },
+    "82": {
+      "canonical": "ఎనభై రెండు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఎనభై రెండు"
+      ]
+    },
+    "83": {
+      "canonical": "ఎనభై మూడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఎనభై మూడు"
+      ]
+    },
+    "84": {
+      "canonical": "ఎనభై నాలుగు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఎనభై నాలుగు"
+      ]
+    },
+    "85": {
+      "canonical": "ఎనభై ఐదు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఎనభై ఐదు"
+      ]
+    },
+    "86": {
+      "canonical": "ఎనభై ఆరు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఎనభై ఆరు"
+      ]
+    },
+    "87": {
+      "canonical": "ఎనభై ఏడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఎనభై ఏడు"
+      ]
+    },
+    "88": {
+      "canonical": "ఎనభై ఎనిమిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఎనభై ఎనిమిది"
+      ]
+    },
+    "89": {
+      "canonical": "ఎనభై తొమ్మిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "ఎనభై తొమ్మిది"
+      ]
+    },
+    "90": {
+      "canonical": "తొంభై",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "తొంభై"
+      ]
+    },
+    "91": {
+      "canonical": "తొంభై ఒకటి",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "తొంభై ఒకటి"
+      ]
+    },
+    "92": {
+      "canonical": "తొంభై రెండు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "తొంభై రెండు"
+      ]
+    },
+    "93": {
+      "canonical": "తొంభై మూడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "తొంభై మూడు"
+      ]
+    },
+    "94": {
+      "canonical": "తొంభై నాలుగు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "తొంభై నాలుగు"
+      ]
+    },
+    "95": {
+      "canonical": "తొంభై ఐదు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "తొంభై ఐదు"
+      ]
+    },
+    "96": {
+      "canonical": "తొంభై ఆరు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "తొంభై ఆరు"
+      ]
+    },
+    "97": {
+      "canonical": "తొంభై ఏడు",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "తొంభై ఏడు"
+      ]
+    },
+    "98": {
+      "canonical": "తొంభై ఎనిమిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "తొంభై ఎనిమిది"
+      ]
+    },
+    "99": {
+      "canonical": "తొంభై తొమ్మిది",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "తొంభై తొమ్మిది"
+      ]
+    },
+    "100": {
+      "canonical": "వంద",
+      "canonical_tokens_missing": [],
+      "known_spellings": [
+        "వంద"
+      ]
+    }
+  },
+  "vocabulary": {
+    "[unk]": {
+      "known": true,
+      "alternatives": {}
+    },
+    "అరవై": {
+      "known": true,
+      "alternatives": {}
+    },
+    "అవును": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ఆరు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ఇచ్చా": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ఇచ్చాను": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ఇరవై": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ఇరవైఐదు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ఇరవైనాలుగు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ఇరవైరెండు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ఈరోజు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ఉంది": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ఎంత": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ఎనభై": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ఎనిమిది": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ఏడు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ఐదు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ఒకటి": {
+      "known": true,
+      "alternatives": {}
+    },
+    "కాదు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "కోత": {
+      "known": true,
+      "alternatives": {}
+    },
+    "గురువారం": {
+      "known": true,
+      "alternatives": {}
+    },
+    "డెబ్బై": {
+      "known": true,
+      "alternatives": {}
+    },
+    "తప్పు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "తొంభై": {
+      "known": true,
+      "alternatives": {}
+    },
+    "తొమ్మిది": {
+      "known": true,
+      "alternatives": {}
+    },
+    "దారం": {
+      "known": true,
+      "alternatives": {}
+    },
+    "నలభై": {
+      "known": true,
+      "alternatives": {}
+    },
+    "నాలుగు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "పంతొమ్మిది": {
+      "known": true,
+      "alternatives": {}
+    },
+    "పదకొండు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "పదమూడు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "పదహారు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "పది": {
+      "known": true,
+      "alternatives": {}
+    },
+    "పదిహేడు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "పదిహేను": {
+      "known": true,
+      "alternatives": {}
+    },
+    "పద్దెనిమిది": {
+      "known": true,
+      "alternatives": {}
+    },
+    "పద్నాలుగు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "పన్నెండు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "పీసు": {
+      "known": false,
+      "alternatives": {
+        "పీస్": true
+      }
+    },
+    "పీసులు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "బాకీ": {
+      "known": true,
+      "alternatives": {}
+    },
+    "బుధవారం": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ముప్పై": {
+      "known": true,
+      "alternatives": {}
+    },
+    "ముప్పైమూడు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "మూడు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "యాభై": {
+      "known": true,
+      "alternatives": {}
+    },
+    "రూపాయలు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "రూపాయి": {
+      "known": true,
+      "alternatives": {}
+    },
+    "రెండు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "వంద": {
+      "known": true,
+      "alternatives": {}
+    },
+    "వందలు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "వద్దు": {
+      "known": true,
+      "alternatives": {}
+    },
+    "శనివారం": {
+      "known": true,
+      "alternatives": {}
+    },
+    "సరే": {
+      "known": true,
+      "alternatives": {}
+    },
+    "సోమవారం": {
+      "known": true,
+      "alternatives": {}
+    }
+  },
+  "grammars": {
+    "record_qty": [
+      "అరవై",
+      "ఆరు",
+      "ఇచ్చా",
+      "ఇచ్చాను",
+      "ఇరవై",
+      "ఇరవైఐదు",
+      "ఇరవైనాలుగు",
+      "ఇరవైరెండు",
+      "ఈరోజు",
+      "ఎనభై",
+      "ఎనిమిది",
+      "ఏడు",
+      "ఐదు",
+      "ఒకటి",
+      "డెబ్బై",
+      "తొంభై",
+      "తొమ్మిది",
+      "నలభై",
+      "నాలుగు",
+      "పంతొమ్మిది",
+      "పదకొండు",
+      "పదమూడు",
+      "పదహారు",
+      "పది",
+      "పదిహేడు",
+      "పదిహేను",
+      "పద్దెనిమిది",
+      "పద్నాలుగు",
+      "పన్నెండు",
+      "పీసులు",
+      "పీస్",
+      "ముప్పై",
+      "ముప్పైమూడు",
+      "మూడు",
+      "యాభై",
+      "రెండు",
+      "వంద",
+      "వందలు",
+      "[unk]"
+    ],
+    "rate": [
+      "అరవై",
+      "ఆరు",
+      "ఇరవై",
+      "ఇరవైఐదు",
+      "ఇరవైనాలుగు",
+      "ఇరవైరెండు",
+      "ఎనభై",
+      "ఎనిమిది",
+      "ఏడు",
+      "ఐదు",
+      "ఒకటి",
+      "డెబ్బై",
+      "తొంభై",
+      "తొమ్మిది",
+      "నలభై",
+      "నాలుగు",
+      "పంతొమ్మిది",
+      "పదకొండు",
+      "పదమూడు",
+      "పదహారు",
+      "పది",
+      "పదిహేడు",
+      "పదిహేను",
+      "పద్దెనిమిది",
+      "పద్నాలుగు",
+      "పన్నెండు",
+      "ముప్పై",
+      "ముప్పైమూడు",
+      "మూడు",
+      "యాభై",
+      "రూపాయలు",
+      "రూపాయి",
+      "రెండు",
+      "వంద",
+      "వందలు",
+      "[unk]"
+    ],
+    "yes": [
+      "అవును",
+      "కాదు",
+      "వద్దు",
+      "సరే",
+      "[unk]"
+    ],
+    "new_amount": [
+      "అరవై",
+      "ఆరు",
+      "ఇరవై",
+      "ఇరవైఐదు",
+      "ఇరవైనాలుగు",
+      "ఇరవైరెండు",
+      "ఎనభై",
+      "ఎనిమిది",
+      "ఏడు",
+      "ఐదు",
+      "ఒకటి",
+      "డెబ్బై",
+      "తొంభై",
+      "తొమ్మిది",
+      "నలభై",
+      "నాలుగు",
+      "పంతొమ్మిది",
+      "పదకొండు",
+      "పదమూడు",
+      "పదహారు",
+      "పది",
+      "పదిహేడు",
+      "పదిహేను",
+      "పద్దెనిమిది",
+      "పద్నాలుగు",
+      "పన్నెండు",
+      "ముప్పై",
+      "ముప్పైమూడు",
+      "మూడు",
+      "యాభై",
+      "రూపాయలు",
+      "రెండు",
+      "వంద",
+      "వందలు",
+      "[unk]"
+    ],
+    "ask_balance": [
+      "అరవై",
+      "అవును",
+      "ఆరు",
+      "ఇచ్చా",
+      "ఇచ్చాను",
+      "ఇరవై",
+      "ఇరవైఐదు",
+      "ఇరవైనాలుగు",
+      "ఇరవైరెండు",
+      "ఈరోజు",
+      "ఉంది",
+      "ఎంత",
+      "ఎనభై",
+      "ఎనిమిది",
+      "ఏడు",
+      "ఐదు",
+      "ఒకటి",
+      "కాదు",
+      "డెబ్బై",
+      "తొంభై",
+      "తొమ్మిది",
+      "నలభై",
+      "నాలుగు",
+      "పంతొమ్మిది",
+      "పదకొండు",
+      "పదమూడు",
+      "పదహారు",
+      "పది",
+      "పదిహేడు",
+      "పదిహేను",
+      "పద్దెనిమిది",
+      "పద్నాలుగు",
+      "పన్నెండు",
+      "పీసులు",
+      "పీస్",
+      "బాకీ",
+      "ముప్పై",
+      "ముప్పైమూడు",
+      "మూడు",
+      "యాభై",
+      "రూపాయలు",
+      "రూపాయి",
+      "రెండు",
+      "వంద",
+      "వందలు",
+      "వద్దు",
+      "సరే",
+      "[unk]"
+    ],
+    "fix": [
+      "అరవై",
+      "అవును",
+      "ఆరు",
+      "ఇచ్చా",
+      "ఇచ్చాను",
+      "ఇరవై",
+      "ఇరవైఐదు",
+      "ఇరవైనాలుగు",
+      "ఇరవైరెండు",
+      "ఈరోజు",
+      "ఉంది",
+      "ఎంత",
+      "ఎనభై",
+      "ఎనిమిది",
+      "ఏడు",
+      "ఐదు",
+      "ఒకటి",
+      "కాదు",
+      "కోత",
+      "గురువారం",
+      "డెబ్బై",
+      "తప్పు",
+      "తొంభై",
+      "తొమ్మిది",
+      "దారం",
+      "నలభై",
+      "నాలుగు",
+      "పంతొమ్మిది",
+      "పదకొండు",
+      "పదమూడు",
+      "పదహారు",
+      "పది",
+      "పదిహేడు",
+      "పదిహేను",
+      "పద్దెనిమిది",
+      "పద్నాలుగు",
+      "పన్నెండు",
+      "పీసులు",
+      "పీస్",
+      "బాకీ",
+      "బుధవారం",
+      "ముప్పై",
+      "ముప్పైమూడు",
+      "మూడు",
+      "యాభై",
+      "రూపాయలు",
+      "రూపాయి",
+      "రెండు",
+      "వంద",
+      "వందలు",
+      "వద్దు",
+      "శనివారం",
+      "సరే",
+      "సోమవారం",
+      "[unk]"
+    ]
+  },
+  "phrases": {
+    "record_qty": {
+      "phrase": "ఈరోజు ఇరవై ఐదు పీసులు ఇచ్చాను",
+      "open": "ఈ రోజు ఇరవై అయిదు పీసులు ఇచ్చాను",
+      "grammar": "ఈరోజు ఇరవైఐదు పీసులు ఇచ్చాను",
+      "open_correct": false,
+      "grammar_correct": true,
+      "seconds": 2.7980625
+    },
+    "rate": {
+      "phrase": "పన్నెండు రూపాయలు",
+      "open": "పన్నెండు రూపాయలు",
+      "grammar": "పన్నెండు రూపాయలు",
+      "open_correct": true,
+      "grammar_correct": true,
+      "seconds": 1.2075
+    },
+    "yes": {
+      "phrase": "అవును",
+      "open": "అవును",
+      "grammar": "అవును",
+      "open_correct": true,
+      "grammar_correct": true,
+      "seconds": 0.49925
+    },
+    "ask_balance": {
+      "phrase": "ఎంత బాకీ ఉంది",
+      "open": "ఎంత బాకీ ఉంది",
+      "grammar": "ఎంత బాకీ ఉంది",
+      "open_correct": true,
+      "grammar_correct": true,
+      "seconds": 1.5441875
+    },
+    "fix": {
+      "phrase": "గురువారం కోత తప్పు",
+      "open": "గురువా రం కోత తప్పు",
+      "grammar": "గురువారం కోత తప్పు",
+      "open_correct": false,
+      "grammar_correct": true,
+      "seconds": 2.1130625
+    },
+    "new_amount": {
+      "phrase": "ఇరవై రూపాయలు",
+      "open": "ఇరవై రూపాయలు",
+      "grammar": "ఇరవై రూపాయలు",
+      "open_correct": true,
+      "grammar_correct": true,
+      "seconds": 1.2539375
+    }
+  }
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Shabana (fictional example)</title>
+  <defs>
+    <clipPath id="c"><circle cx="128" cy="128" r="128"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="256" height="256" fill="#E8921E"/>
+    <circle cx="128" cy="128" r="104" fill="#F2B04F"/>
+    <circle cx="128" cy="128" r="104" fill="none" stroke="#B98B2E" stroke-width="2" stroke-dasharray="1.5 7" stroke-linecap="round"/>
+    <path d="M30 290 C36 226 74 200 106 194 L150 194 C182 200 220 226 226 290 Z" fill="#2E3F8F"/>
+    <path d="M30 290 C36 226 74 200 106 194" fill="none" stroke="#B98B2E" stroke-width="3"/>
+    <path d="M150 194 C182 200 220 226 226 290" fill="none" stroke="#B98B2E" stroke-width="3"/>
+    <path d="M84 206 C96 198 110 194 128 194 C146 194 160 198 172 206 L184 290 L72 290 Z" fill="#C97716"/>
+    <path d="M112 196 L128 224 L144 196 Z" fill="#E8921E"/>
+    <path d="M118 208 L128 224 L138 208" fill="none" stroke="#B98B2E" stroke-width="2.4"/>
+    <rect x="114" y="168" width="28" height="34" rx="10" fill="#92593A"/>
+    <g transform="translate(128 116) scale(1.38) translate(-400 -190)">
+      <path d="M356 212 C352 164 372 140 400 140 C428 140 448 164 444 212 C442 234 438 244 430 248 Q400 258 370 248 C362 244 358 234 356 212 Z" fill="#2E3F8F"/>
+      <ellipse cx="400" cy="190" rx="30" ry="36" fill="#A86B45"/>
+      <path d="M370 182 C372 160 386 152 400 152 C414 152 428 160 430 182 C424 170 414 164 400 166 C386 164 376 170 370 182 Z" fill="#231A17"/>
+      <ellipse cx="389" cy="192" rx="2.8" ry="3.4" fill="#1C2340"/>
+      <ellipse cx="411" cy="192" rx="2.8" ry="3.4" fill="#1C2340"/>
+      <path d="M382 188 q6 -3 12 0 M405 188 q6 -3 12 0" fill="none" stroke="#1C2340" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M381 181 q6 -3 12 -1 M406 180 q6 -2 12 1" fill="none" stroke="#231A17" stroke-width="2" stroke-linecap="round"/>
+      <path d="M400 195 q-2 8 2 10" fill="none" stroke="#92593A" stroke-width="2" stroke-linecap="round"/>
+      <path d="M391 212 q9 6 18 0" fill="none" stroke="#7A3F2A" stroke-width="2.4" stroke-linecap="round"/>
+      <ellipse cx="381" cy="205" rx="5" ry="3" fill="#C27D57" opacity="0.6"/>
+      <ellipse cx="419" cy="205" rx="5" ry="3" fill="#C27D57" opacity="0.6"/>
+      <path d="M356 212 C352 164 372 140 400 140 C428 140 448 164 444 212" fill="none" stroke="#B98B2E" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

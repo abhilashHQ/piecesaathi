@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>PieceSaathi (पीस साथी)</title><style>
+@font-face {font-family:Mukta;src:url('../../frontend/public/fonts/Mukta-Regular.ttf') format('truetype');font-weight:400}
+@font-face {font-family:Mukta;src:url('../../frontend/public/fonts/Mukta-SemiBold.ttf') format('truetype');font-weight:600}
+@font-face {font-family:Tiro;src:url('../../frontend/public/fonts/TiroDevanagariHindi-Regular.ttf') format('truetype')}
+@page {size:1280px 720px;margin:0}
+* {box-sizing:border-box}
+html, body {margin:0;background:#EADCC2;color:#1C2340;font-family:Mukta,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.slide {width:1280px;height:720px;position:relative;padding:54px 76px 43px;background:#F6EEDF;
+display:flex;flex-direction:column;page-break-after:always;border-left:11px solid #2E3F8F}
+.slide:last-child {page-break-after:auto}
+h1 {font:400 52px/1.12 Tiro,serif;letter-spacing:-.45px;margin:0 0 30px;color:#2E3F8F;text-wrap:balance}
+ul {margin:0;padding:0;list-style:none}
+li {border-top:1px solid #B98B2E;padding:13px 0 12px;font-size:27px;line-height:1.23;overflow-wrap:normal}
+.dense li {font-size:25.5px;padding:10px 0;line-height:1.21}
+.dense h1 {font-size:49px;margin-bottom:22px}
+.source {margin:auto 0 0;padding-top:12px;font-size:18.5px;line-height:1.18;color:#464050}
+code {font:inherit;font-weight:600}
+.cover {border-left:0;border-top:14px solid #E8921E;padding:88px 84px 55px}
+.cover h1 {font-size:80px;margin:0 0 21px}
+.description {font-size:37px;line-height:1.18;max-width:900px;margin:0 0 36px}
+.metadata {font-size:24px;line-height:1.24;margin:0}
+.links {margin-top:auto;border-top:2px solid #B98B2E;padding-top:17px;color:#2E3F8F;font-size:19px;line-height:1.28}
+.links p {margin:0}
+@media screen {.slide {margin:0 auto 16px}}
+</style></head><body>
+<section class="slide cover">
+<h1>PieceSaathi (पीस साथी)</h1>
+<p class="description">A voice ledger in Hindi and Telugu for women who do embroidery at home and get paid by the piece.</p>
+<p class="metadata">Scaler HackOS x Wispr Flow · Build for Bharat · Round 2</p>
+<p class="metadata">Theme · Livelihoods and small business</p>
+<div class="links">
+<p>[[TEAM / BUILDER NAME]]</p>
+<p>[[GITHUB_URL]]</p>
+<p>[[YOUTUBE_URL]]</p>
+<p>[[LIVE_URL (optional)]]</p>
+</div>
+</section>
+<section class="slide">
+<h1>On settlement day, the contractor’s register is often the only organised record.</h1>
+<ul>
+<li>A Delhi case study reports irregular work, poor rates and no security of wage payment among home-based embroiderers hired through contractors.</li>
+<li>Our observation is that workers may rely on paper slips and memory for their side of the account.</li>
+<li>To check what she is owed, a worker has to piece together her own record before she can compare it with the register.</li>
+</ul>
+<p class="source">Sources · Delhi case study on home-based embroidery workers and PieceSaathi problem framing.</p>
+</section>
+<section class="slide">
+<h1>A missing bundle can hide behind a plausible balance.</h1>
+<ul>
+<li>In our fictional example, Shabana delivers another bundle on Saturday.</li>
+<li>At settlement, the contractor’s register still shows ₹150 due.</li>
+<li>To question that figure, she needs Saturday’s piece count and rate alongside Thursday’s thread deduction.</li>
+</ul>
+<p class="source">Source · PieceSaathi fictional settlement example.</p>
+</section>
+<section class="slide">
+<h1>She can keep a ledger by speaking Hindi or Telugu.</h1>
+<ul>
+<li>She picks a language on the intro, says how many pieces she delivered, then answers the app’s question about the rate.</li>
+<li>The app reads the entry back in her chosen language and saves it only after she says or taps yes.</li>
+<li>When she corrects a deduction, the ledger keeps the original amount and adds her correction.</li>
+<li>On settlement day she can print a slip showing which entries differ from the contractor’s register.</li>
+</ul>
+<p class="source">Source · PieceSaathi prototype, delivery and correction flow.</p>
+</section>
+<section class="slide">
+<h1>She can record the handover in the same Hindi she speaks.</h1>
+<ul>
+<li>With a cloth bundle in hand at handover, saying what she delivered can be quicker than opening a form.</li>
+<li>She already says the quantities and rates aloud to the contractor, so she can use the same words to record them.</li>
+<li>She can check the arithmetic by listening as the app reads back the piece count, rate and total.</li>
+<li>Workers who find Devanagari slow to type on a phone can enter the same details by speaking Hindi.</li>
+</ul>
+<p class="source">Source · PieceSaathi handover scenario and prototype readback.</p>
+</section>
+<section class="slide dense">
+<h1>The demo traces a ₹310 gap to Saturday and Thursday.</h1>
+<ul>
+<li>Say “आज पच्चीस पीस दिए” (I delivered 25 pieces today), then “बारह रुपये” (twelve rupees) when asked the rate.</li>
+<li>After the readback of 25 × ₹12 = ₹300, say “हाँ” (yes) to save Saturday’s bundle.</li>
+<li>Ask “कितना बाकी है?” (How much is due?) to hear the new balance, ₹150 + ₹300 = ₹450.</li>
+<li>Open the contractor’s register to see which row is missing, then say “गुरुवार की कटौती गलत है” (Thursday’s deduction is wrong).</li>
+<li>Answer “बीस रुपये” (twenty rupees), then “हाँ” (yes) to confirm the smaller deduction, which raises her balance by ₹30 − ₹20 = ₹10.</li>
+<li>Open the settlement slip to see why her ₹460 exceeds his ₹150 by ₹310 (Saturday’s ₹300 + Thursday’s ₹10).</li>
+</ul>
+<p class="source">Source · PieceSaathi guided demo and settlement slip.</p>
+</section>
+<section class="slide">
+<h1>She can hear a wrong number before it enters her ledger.</h1>
+<ul>
+<li>In a synthetic Hindi voice test, unrestricted recognition heard “40 pieces at ₹12 a piece” as “40 lakh rupees fee.”</li>
+<li>Vosk listens for different words at each step, such as number words when the app asks for the rate.</li>
+<li>In that test, restricted recognition dropped words, so the app could ask again for the missing number.</li>
+<li>She can listen to the amount before confirming, and even a second yes saves the entry only once.</li>
+</ul>
+<p class="source">Source · PieceSaathi synthetic speech test and confirmation flow.</p>
+</section>
+<section class="slide dense">
+<h1>I would start with home-based garment and embroidery workers in Delhi.</h1>
+<ul>
+<li>Across India, 4.71 million women in agricultural home-based work + 12.48 million in non-agricultural home-based work = 17.19 million.</li>
+<li>The share dependent on another unit for work and market access gives our segment ceiling (17.19 million × 33% ≈ 5.7 million).</li>
+<li>The survey lacked the detail to identify subcontracted piece-rate workers, who are often classified as independent, so the dependent count is likely low.</li>
+<li>Of all women home-based workers, 39% were urban.</li>
+<li>Among women employed in apparel manufacturing, 72.2% worked from home.</li>
+<li>I would start with Hindi-speaking workers in one Delhi garment and embroidery cluster through one worker collective.</li>
+</ul>
+<p class="source">Source · WIEGO Statistical Brief 23, based on India’s Periodic Labour Force Survey, 2017-18.</p>
+</section>
+<section class="slide dense">
+<h1>Listening and speaking both work offline after the first build.</h1>
+<ul>
+<li>Vosk recognises speech locally using its bundled Hindi (vosk-model-small-hi-0.22) and Telugu (vosk-model-small-te-0.42) models, both Apache 2.0.</li>
+<li>If Vosk fails, the app shows recognition is unavailable and neither the microphone nor the example clips can produce entries by voice.</li>
+<li>Piper’s Hindi voice (hi_IN-pratham-medium) uses a dataset under CC BY-NC-SA 4.0 (non-commercial).</li>
+<li>Piper’s Telugu voice (te_IN-padmavathi-medium) uses a dataset under CC BY 4.0.</li>
+<li>If Piper fails, eSpeak NG (GPL-3.0) can still speak Hindi, and the screen shows replies in either language.</li>
+<li>A phone or browser and hosting are the main costs because offline speech needs no API key and carries no per-minute charge.</li>
+</ul>
+<p class="source">Sources · Vosk model licences, Piper Hindi and Telugu model cards, eSpeak NG licence and PieceSaathi prototype.</p>
+</section>
+<section class="slide">
+<h1>A commercial launch would need a replacement for the Hindi Piper voice.</h1>
+<ul>
+<li>Before commercial use, I would replace the Piper voice with a commercially licensed Hindi voice, such as Sarvam’s Bulbul under its paid terms.</li>
+<li>The Telugu Padmavathi dataset licence permits commercial use with attribution.</li>
+<li>Sarvam’s published prices were about ₹30 per audio hour for recognition and about ₹30 per 10,000 characters for Bulbul v3 speech.</li>
+<li>Our server handles recognition and speech synthesis without an API key, so we pay for server capacity with no per-minute speech fee.</li>
+<li>If cloud prices rise or service stops, I would keep Vosk for input and use the offline eSpeak NG fallback for replies.</li>
+</ul>
+<p class="source">Sources · Piper Hindi and Telugu model cards, Sarvam AI pricing (November 2026) and PieceSaathi prototype.</p>
+</section>
+<section class="slide">
+<h1>Accuracy on workers’ own voices is still unknown.</h1>
+<ul>
+<li>Telugu testing used synthetic clips only, with 6 of 6 gate phrases matching after normalisation under narrow per-step word lists.</li>
+<li>The Telugu copy has yet to be reviewed by a native speaker.</li>
+<li>The Hindi example clips also use a synthetic voice.</li>
+<li>Accuracy on real voices, across accents and in background noise, has not yet been measured.</li>
+<li>Shabana is a fictional example user.</li>
+<li>Before any pilot claims, I would measure recognition accuracy by comparing each worker’s spoken quantities and rates with the app’s transcript.</li>
+</ul>
+<p class="source">Sources · PieceSaathi Telugu feasibility gate, prototype test conditions and fictional demo.</p>
+</section>
+<section class="slide dense">
+<h1>I would recruit through one Delhi worker collective.</h1>
+<ul>
+<li>I would approach an organiser at a collective serving home-based garment and embroidery workers and ask to observe a settlement session.</li>
+<li>If invited, I would run supervised sessions with a handful of workers, each using her own record.</li>
+<li>I would measure whether a worker can find and explain a mismatch in her own record unaided.</li>
+<li>I would note where she needed a prompt, revise that step and ask the organiser to run the same exercise with another group.</li>
+<li>If workers could do it unaided, I would ask the collective’s organisers to introduce the ledger at their other settlement meetings.</li>
+</ul>
+</section>
+<section class="slide">
+<h1>In the next round, I would let workers track a partly accepted bundle.</h1>
+<ul>
+<li>I would test a delivery where the contractor accepts part of a bundle and carries the rest forward as pending.</li>
+<li>I would let a worker change the rate by design and keep separate records for different contractors.</li>
+<li>I would replace synthetic prompts with human-recorded Hindi prompts.</li>
+<li>I would build an installable Android progressive web app and study recognition accuracy with real workers across accents and background noise.</li>
+</ul>
+</section></body></html>

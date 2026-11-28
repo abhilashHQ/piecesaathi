@@ -1,0 +1,25 @@
+{
+  "name": "piecesaathi-intro",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build-art": "node scripts/outline-text.mjs && node scripts/sync-assets.mjs && node scripts/split-layers.mjs",
+    "preview-art": "node scripts/svg-to-png.mjs ../design/story out/preview 1600",
+    "studio": "npm run build-art && remotion studio",
+    "render": "npm run build-art && remotion render Intro out/intro.mp4 --codec=h264 --crf=18",
+    "frames": "npm run build-art && remotion render Intro out/frames --frames=60,180,250,330,450,560 --image-format=png"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "@remotion/fonts": "4.0.547",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "@types/react": "19.2.18",
+    "harfbuzzjs": "1.6.4",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,10 @@
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+**/.venv
+.git
+.env
+data
+frontend/dist
+video
+design/story/src
